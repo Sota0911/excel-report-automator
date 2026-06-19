@@ -1,0 +1,506 @@
+date,product,category,quantity,unit_price,sales_rep,region
+2024-05-05,Wireless Mouse,Electronics,9,3167,Watanabe,Tokyo
+2024-02-17,Keyboard Mechanical,Electronics,1,11812,Tanaka,Sapporo
+2024-08-02,Office Chair,Furniture,18,46944,Tanaka,Osaka
+2024-04-20,Ballpoint Pen Set,Stationery,5,774,Tanaka,Fukuoka
+2024-11-05,Wireless Mouse,Electronics,12,3401,Yamamoto,Sapporo
+2024-02-10,Wireless Mouse,Electronics,13,3831,Watanabe,Nagoya
+2024-01-24,Keyboard Mechanical,Electronics,3,11261,Tanaka,Osaka
+2024-11-21,Wireless Mouse,Electronics,15,3416,Sato,Osaka
+2024-11-07,Standing Desk,Furniture,3,81148,Suzuki,Osaka
+2024-04-22,Whiteboard,Furniture,18,14638,Tanaka,Osaka
+2024-05-17,Laptop Pro,Electronics,13,127321,Watanabe,Nagoya
+2024-11-25,Office Chair,Furniture,13,46398,Suzuki,Sapporo
+2024-08-07,Monitor 27inch,Electronics,19,52390,Suzuki,Osaka
+2024-02-26,Monitor 27inch,Electronics,2,54928,Yamamoto,Sapporo
+2024-08-27,Wireless Mouse,Electronics,20,3419,Tanaka,Tokyo
+2024-02-27,Monitor 27inch,Electronics,11,57759,Tanaka,Nagoya
+2024-02-24,Monitor 27inch,Electronics,17,57881,Watanabe,Sapporo
+2024-10-03,Office Chair,Furniture,6,41875,Tanaka,Sapporo
+2024-07-04,Notebook A4,Stationery,4,498,Sato,Osaka
+2024-02-10,Laptop Pro,Electronics,19,113780,Tanaka,Sapporo
+2024-10-08,USB-C Hub,Electronics,16,7405,Watanabe,Fukuoka
+2024-06-08,Office Chair,Furniture,7,48860,Sato,Fukuoka
+2024-04-25,Monitor 27inch,Electronics,8,54466,Watanabe,Osaka
+2024-12-28,Keyboard Mechanical,Electronics,3,11328,Tanaka,Nagoya
+2024-12-08,Wireless Mouse,Electronics,9,3509,Watanabe,Sapporo
+2024-07-27,Whiteboard,Furniture,16,14228,Yamamoto,Nagoya
+2024-12-10,Ballpoint Pen Set,Stationery,2,785,Tanaka,Fukuoka
+2024-05-07,Notebook A4,Stationery,4,530,Suzuki,Fukuoka
+2024-02-08,USB-C Hub,Electronics,8,7645,Watanabe,Tokyo
+2024-01-08,Laptop Pro,Electronics,18,123651,Suzuki,Osaka
+2024-07-24,Ballpoint Pen Set,Stationery,7,797,Tanaka,Fukuoka
+2024-05-26,Standing Desk,Furniture,15,84653,Watanabe,Fukuoka
+2024-01-30,USB-C Hub,Electronics,7,7503,Sato,Tokyo
+2024-09-28,Laptop Pro,Electronics,17,122020,Tanaka,Osaka
+2024-07-25,Wireless Mouse,Electronics,8,3566,Suzuki,Sapporo
+2024-08-02,Keyboard Mechanical,Electronics,3,10895,Sato,Nagoya
+2024-05-02,Office Chair,Furniture,11,46527,Sato,Fukuoka
+2024-01-05,Notebook A4,Stationery,3,542,Tanaka,Tokyo
+2024-03-08,Monitor 27inch,Electronics,9,51844,Suzuki,Nagoya
+2024-12-26,Standing Desk,Furniture,18,72660,Watanabe,Tokyo
+2024-03-09,Monitor 27inch,Electronics,4,52793,Watanabe,Osaka
+2024-06-24,Standing Desk,Furniture,7,74595,Sato,Sapporo
+2024-02-17,Whiteboard,Furniture,2,14253,Tanaka,Tokyo
+2024-03-23,Notebook A4,Stationery,9,527,Yamamoto,Sapporo
+2024-10-06,Laptop Pro,Electronics,5,110684,Watanabe,Osaka
+2024-07-05,Ballpoint Pen Set,Stationery,10,740,Tanaka,Nagoya
+2024-06-30,Office Chair,Furniture,4,46638,Yamamoto,Sapporo
+2024-03-24,USB-C Hub,Electronics,8,8681,Yamamoto,Tokyo
+2024-07-29,USB-C Hub,Electronics,11,8378,Suzuki,Nagoya
+2024-07-14,USB-C Hub,Electronics,4,8459,Suzuki,Osaka
+2024-04-24,Whiteboard,Furniture,,14548,Sato,Nagoya
+2024-06-28,Wireless Mouse,Electronics,9,3826,Watanabe,Nagoya
+2024-04-01,Laptop Pro,Electronics,9,110768,Tanaka,Tokyo
+2024-08-11,Keyboard Mechanical,Electronics,11,11842,Yamamoto,Sapporo
+2024-01-01,Office Chair,Furniture,14,42792,Suzuki,Nagoya
+2024-11-15,Ballpoint Pen Set,Stationery,11,731,Sato,Sapporo
+2024-07-25,Standing Desk,Furniture,11,80603,Suzuki,Fukuoka
+2024-11-11,Ballpoint Pen Set,Stationery,6,828,Tanaka,Nagoya
+2024-11-06,Standing Desk,Furniture,19,73478,Yamamoto,Osaka
+2024-12-03,Monitor 27inch,Electronics,6,54705,Watanabe,Nagoya
+2024-12-10,Wireless Mouse,Electronics,8,3722,Suzuki,Tokyo
+2024-11-08,Laptop Pro,Electronics,16,113876,Yamamoto,Sapporo
+2024-09-10,Office Chair,Furniture,13,46965,Tanaka,Tokyo
+2024-08-25,Ballpoint Pen Set,Stationery,17,755,Tanaka,Fukuoka
+2024-10-13,USB-C Hub,Electronics,17,8482,Yamamoto,Sapporo
+2024-08-16,Monitor 27inch,Electronics,18,54194,Yamamoto,Fukuoka
+2024-09-23,Standing Desk,Furniture,9,81927,Yamamoto,Tokyo
+2024-06-12,Standing Desk,Furniture,11,73858,Suzuki,Osaka
+2024-02-02,Ballpoint Pen Set,Stationery,7,831,Yamamoto,Fukuoka
+2024-07-18,Laptop Pro,Electronics,14,112964,Tanaka,Sapporo
+2024-06-01,Ballpoint Pen Set,Stationery,12,796,Yamamoto,Sapporo
+2024-09-06,Monitor 27inch,Electronics,8,58298,Tanaka,Fukuoka
+2024-03-25,Notebook A4,Stationery,13,516,Watanabe,Sapporo
+2024-10-15,Laptop Pro,Electronics,19,129766,Yamamoto,Osaka
+2024-07-13,Whiteboard,Furniture,9,14045,Sato,Fukuoka
+2024-05-09,Standing Desk,Furniture,14,81931,Watanabe,Tokyo
+2024-11-29,Notebook A4,Stationery,3,472,Suzuki,Osaka
+2024-03-05,Laptop Pro,Electronics,8,122912,Suzuki,Fukuoka
+2024-11-06,Standing Desk,Furniture,6,82163,Tanaka,Osaka
+2024-06-08,Standing Desk,Furniture,1,71886,Yamamoto,Fukuoka
+2024-02-22,Office Chair,Furniture,8,41183,Watanabe,Tokyo
+2024-09-29,Keyboard Mechanical,Electronics,12,12678,Watanabe,Nagoya
+2024-02-24,Laptop Pro,Electronics,16,128389,Yamamoto,Osaka
+2024-11-29,Ballpoint Pen Set,Stationery,17,748,Watanabe,Fukuoka
+2024-05-17,Whiteboard,Furniture,19,14806,Tanaka,Nagoya
+2024-10-18,Whiteboard,Furniture,15,14231,Tanaka,Fukuoka
+2024-06-30,Notebook A4,Stationery,7,468,Watanabe,Nagoya
+2024-02-13,Monitor 27inch,Electronics,7,49611,Watanabe,Osaka
+2024-08-17,Whiteboard,Furniture,16,15437,Suzuki,Fukuoka
+2024-07-07,Office Chair,Furniture,19,43255,Yamamoto,Sapporo
+2024-05-18,Notebook A4,Stationery,15,485,Suzuki,Nagoya
+2024-04-08,Wireless Mouse,Electronics,6,3670,Watanabe,Sapporo
+2024-04-09,Keyboard Mechanical,Electronics,4,11479,Sato,Tokyo
+2024-01-28,Monitor 27inch,Electronics,2,50892,Suzuki,Fukuoka
+2024-05-25,Wireless Mouse,Electronics,19,3760,Suzuki,Tokyo
+2024-02-28,Standing Desk,Furniture,16,84880,Tanaka,Sapporo
+2024-06-04,Laptop Pro,Electronics,19,111641,Watanabe,Fukuoka
+2024-04-25,Keyboard Mechanical,Electronics,20,12230,Yamamoto,Nagoya
+2024-10-18,Keyboard Mechanical,Electronics,10,13176,Tanaka,Osaka
+2024-03-21,Office Chair,Furniture,3,42881,Suzuki,Tokyo
+2024-08-28,Ballpoint Pen Set,Stationery,20,792,Sato,Fukuoka
+2024-11-16,Wireless Mouse,Electronics,9,3631,Suzuki,Fukuoka
+2024-05-16,Wireless Mouse,Electronics,5,3531,Suzuki,Nagoya
+2024-05-27,Keyboard Mechanical,Electronics,19,12597,Sato,Fukuoka
+2024-08-12,Standing Desk,Furniture,16,78007,Yamamoto,Nagoya
+2024-04-27,Keyboard Mechanical,Electronics,3,11400,Watanabe,Sapporo
+2024-10-22,Laptop Pro,Electronics,9,131989,Yamamoto,Sapporo
+2024-10-26,Whiteboard,Furniture,6,16248,Tanaka,Fukuoka
+2024-12-09,Notebook A4,Stationery,11,490,Yamamoto,Fukuoka
+2024-10-08,Standing Desk,Furniture,13,80536,Sato,Nagoya
+2024-10-08,Standing Desk,Furniture,13,80536,Sato,Nagoya
+2024-09-20,Wireless Mouse,Electronics,13,3829,Watanabe,Fukuoka
+2024-07-04,Ballpoint Pen Set,Stationery,17,728,Yamamoto,Tokyo
+2024-05-27,Office Chair,Furniture,5,42903,Tanaka,Tokyo
+2024-06-08,Keyboard Mechanical,Electronics,6,12718,Tanaka,Osaka
+2024-11-27,Wireless Mouse,Electronics,4,3473,Sato,Sapporo
+2024-08-29,Standing Desk,Furniture,16,76681,Yamamoto,Osaka
+2024-02-05,Keyboard Mechanical,Electronics,5,12019,Yamamoto,Nagoya
+2024-05-24,Monitor 27inch,Electronics,1,52438,Watanabe,Fukuoka
+2024-06-25,USB-C Hub,Electronics,16,7914,Yamamoto,Fukuoka
+2024-10-19,Notebook A4,Stationery,8,536,Yamamoto,Tokyo
+2024-07-16,Notebook A4,Stationery,13,524,Suzuki,Fukuoka
+2024-06-18,Laptop Pro,Electronics,19,111029,Yamamoto,Tokyo
+2024-03-14,Monitor 27inch,Electronics,1,59514,Suzuki,Tokyo
+2024-06-22,Whiteboard,Furniture,9,15844,Tanaka,Nagoya
+2024-11-16,Monitor 27inch,Electronics,11,53680,Watanabe,Tokyo
+2024-04-26,Keyboard Mechanical,Electronics,10,10964,Tanaka,Tokyo
+2024-01-15,Whiteboard,Furniture,10,13999,Sato,Nagoya
+2024-09-28,Notebook A4,Stationery,8,493,Suzuki,Osaka
+2024-11-13,USB-C Hub,Electronics,13,7326,Watanabe,Osaka
+2024-11-13,USB-C Hub,Electronics,13,7326,Watanabe,Osaka
+2024-08-23,Office Chair,Furniture,9,44650,Yamamoto,Nagoya
+2024-06-25,Monitor 27inch,Electronics,15,51237,Yamamoto,Nagoya
+2024-07-15,Whiteboard,Furniture,7,16035,Yamamoto,Sapporo
+2024-01-12,Notebook A4,Stationery,10,507,Sato,Tokyo
+2024-11-06,Keyboard Mechanical,Electronics,2,12876,Sato,Osaka
+2024-11-21,Keyboard Mechanical,Electronics,8,12724,Suzuki,Tokyo
+2024-01-18,Laptop Pro,Electronics,15,115414,Tanaka,Nagoya
+2024-04-12,Notebook A4,Stationery,6,524,Sato,Sapporo
+2024-05-11,Monitor 27inch,Electronics,6,59548,Sato,Nagoya
+2024-03-13,Wireless Mouse,Electronics,3,3477,Yamamoto,Sapporo
+2024-01-08,Notebook A4,Stationery,13,459,Sato,Nagoya
+2024-02-25,Keyboard Mechanical,Electronics,12,11714,Watanabe,Sapporo
+2024-11-27,Notebook A4,Stationery,8,541,Sato,Fukuoka
+2024-06-04,Wireless Mouse,Electronics,2,3247,Suzuki,Sapporo
+2024-12-09,USB-C Hub,Electronics,12,7821,Watanabe,Fukuoka
+2024-07-31,Keyboard Mechanical,Electronics,5,12581,Watanabe,Fukuoka
+2024-04-21,Standing Desk,Furniture,12,70710,Sato,Tokyo
+2024-02-01,Notebook A4,Stationery,12,504,Tanaka,Fukuoka
+2024-01-11,Wireless Mouse,Electronics,20,3613,Suzuki,Sapporo
+2024-04-16,Office Chair,Furniture,18,41117,Suzuki,Nagoya
+2024-01-02,USB-C Hub,Electronics,20,8461,Suzuki,Sapporo
+2024-12-04,Standing Desk,Furniture,4,82656,Sato,Osaka
+2024-05-15,Keyboard Mechanical,Electronics,6,11577,Watanabe,Tokyo
+2024-09-19,Wireless Mouse,Electronics,12,3483,Suzuki,Sapporo
+2024-06-03,Laptop Pro,Electronics,17,125453,Tanaka,Fukuoka
+2024-09-08,Ballpoint Pen Set,Stationery,4,788,Tanaka,Nagoya
+2024-05-20,Keyboard Mechanical,Electronics,5,11156,Sato,Fukuoka
+2024-09-15,Keyboard Mechanical,Electronics,15,12073,Tanaka,Sapporo
+2024-07-30,Office Chair,Furniture,8,44370,Yamamoto,Tokyo
+2024-07-10,Notebook A4,Stationery,9,492,Yamamoto,Tokyo
+2024-08-09,Wireless Mouse,Electronics,3,3732,Suzuki,Sapporo
+2024-10-14,Laptop Pro,Electronics,18,122075,Sato,Fukuoka
+2024-06-08,Laptop Pro,Electronics,20,131241,Suzuki,Osaka
+2024-06-28,Whiteboard,Furniture,4,14172,Sato,Sapporo
+2024-11-14,Office Chair,Furniture,18,47764,Tanaka,Sapporo
+2024-12-25,Standing Desk,Furniture,9,70651,Sato,Tokyo
+2024-12-02,USB-C Hub,Electronics,19,8591,Tanaka,Tokyo
+2024-08-20,Monitor 27inch,Electronics,14,51866,Sato,Sapporo
+2024-03-20,Keyboard Mechanical,Electronics,2,11003,Tanaka,Nagoya
+2024-11-06,Whiteboard,Furniture,16,15485,Watanabe,Tokyo
+2024-12-13,Notebook A4,Stationery,10,492,Sato,Tokyo
+2024-01-29,Office Chair,Furniture,,44057,Suzuki,Osaka
+2024-01-04,Standing Desk,Furniture,4,74715,Suzuki,Fukuoka
+2024-10-13,Monitor 27inch,Electronics,17,57240,Tanaka,Fukuoka
+2024-02-09,Laptop Pro,Electronics,15,118469,Watanabe,Fukuoka
+2024-01-11,Ballpoint Pen Set,Stationery,13,766,Watanabe,Fukuoka
+2024-05-04,Notebook A4,Stationery,4,458,Tanaka,Fukuoka
+2024-06-19,Standing Desk,Furniture,8,81834,Tanaka,Sapporo
+2024-06-28,Monitor 27inch,Electronics,12,51632,Suzuki,Osaka
+2024-03-29,Wireless Mouse,Electronics,7,3252,Tanaka,Osaka
+2024-10-23,Whiteboard,Furniture,19,14891,Watanabe,Sapporo
+2024-03-18,Notebook A4,Stationery,11,536,Sato,Nagoya
+2024-02-07,Keyboard Mechanical,Electronics,17,10934,Tanaka,Nagoya
+2024-11-10,Standing Desk,Furniture,3,71397,Watanabe,Sapporo
+2024-11-29,Laptop Pro,Electronics,19,118793,Watanabe,Osaka
+2024-02-13,Laptop Pro,Electronics,11,118812,Suzuki,Fukuoka
+2024-03-22,Whiteboard,Furniture,20,15072,Yamamoto,Fukuoka
+2024-11-19,Notebook A4,Stationery,2,517,Tanaka,Sapporo
+2024-03-17,Ballpoint Pen Set,Stationery,20,765,Suzuki,Nagoya
+2024-03-07,Standing Desk,Furniture,13,85296,Sato,Sapporo
+2024-03-06,Ballpoint Pen Set,Stationery,11,822,Watanabe,Tokyo
+2024-07-04,Ballpoint Pen Set,Stationery,1,801,Sato,Fukuoka
+2024-03-20,Office Chair,Furniture,5,42538,Tanaka,Sapporo
+2024-01-20,Monitor 27inch,Electronics,17,58686,Watanabe,Osaka
+2024-04-02,Keyboard Mechanical,Electronics,6,11704,Suzuki,Fukuoka
+2024-08-15,Laptop Pro,Electronics,8,117860,Yamamoto,Osaka
+2024-04-09,Monitor 27inch,Electronics,16,52130,Yamamoto,Fukuoka
+2024-09-27,Standing Desk,Furniture,17,82338,Suzuki,Sapporo
+2024-11-24,USB-C Hub,Electronics,2,8596,Tanaka,Sapporo
+2024-05-19,Wireless Mouse,Electronics,6,3349,Yamamoto,Tokyo
+2024-01-14,Office Chair,Furniture,12,47850,Sato,Osaka
+2024-04-24,Ballpoint Pen Set,Stationery,,879,Sato,Osaka
+2024-12-22,USB-C Hub,Electronics,16,7261,Yamamoto,Fukuoka
+2024-01-10,Keyboard Mechanical,Electronics,3,10812,Watanabe,Sapporo
+2024-05-01,Monitor 27inch,Electronics,10,54155,Yamamoto,Sapporo
+2024-11-01,Whiteboard,Furniture,16,13688,Watanabe,Osaka
+2024-11-10,USB-C Hub,Electronics,1,7666,Suzuki,Tokyo
+2024-09-26,Monitor 27inch,Electronics,3,60221,Watanabe,Sapporo
+2024-01-23,Laptop Pro,Electronics,16,117370,Sato,Tokyo
+2024-05-03,Notebook A4,Stationery,12,528,Watanabe,Nagoya
+2024-06-22,USB-C Hub,Electronics,18,7270,Yamamoto,Fukuoka
+2024-08-22,USB-C Hub,Electronics,3,8498,Suzuki,Tokyo
+2024-07-22,Notebook A4,Stationery,17,543,Sato,Tokyo
+2024-12-01,Office Chair,Furniture,2,43074,Sato,Fukuoka
+2024-06-22,Ballpoint Pen Set,Stationery,13,838,Yamamoto,Nagoya
+2024-08-05,Monitor 27inch,Electronics,3,52433,Suzuki,Sapporo
+2024-06-16,Standing Desk,Furniture,3,75210,Watanabe,Fukuoka
+2024-08-16,USB-C Hub,Electronics,12,8303,Sato,Sapporo
+2024-02-08,Ballpoint Pen Set,Stationery,2,763,Watanabe,Osaka
+2024-12-13,Laptop Pro,Electronics,20,111426,Tanaka,Osaka
+2024-01-17,Notebook A4,Stationery,19,486,Sato,Nagoya
+2024-03-11,Whiteboard,Furniture,19,15789,Sato,Osaka
+2024-09-12,Wireless Mouse,Electronics,6,3168,Tanaka,Nagoya
+2024-11-09,Standing Desk,Furniture,7,81182,Yamamoto,Osaka
+2024-08-19,Wireless Mouse,Electronics,3,3245,Tanaka,Nagoya
+2024-10-04,Notebook A4,Stationery,18,520,Suzuki,Osaka
+2024-04-12,Notebook A4,Stationery,4,500,Yamamoto,Tokyo
+2024-08-27,Notebook A4,Stationery,12,505,Watanabe,Tokyo
+2024-09-26,Wireless Mouse,Electronics,16,3366,Watanabe,Tokyo
+2024-08-18,USB-C Hub,Electronics,3,8755,Suzuki,Sapporo
+2024-08-09,Keyboard Mechanical,Electronics,5,11236,Tanaka,Sapporo
+2024-06-14,USB-C Hub,Electronics,6,7686,Watanabe,Nagoya
+2024-05-20,Wireless Mouse,Electronics,18,3325,Watanabe,Tokyo
+2024-10-24,Monitor 27inch,Electronics,19,56550,Watanabe,Nagoya
+2024-02-11,Keyboard Mechanical,Electronics,1,10898,Watanabe,Nagoya
+2024-11-12,Office Chair,Furniture,14,47402,Watanabe,Nagoya
+2024-06-01,Standing Desk,Furniture,13,77733,Suzuki,Fukuoka
+2024-06-23,Ballpoint Pen Set,Stationery,7,797,Sato,Nagoya
+2024-09-20,Ballpoint Pen Set,Stationery,12,740,Yamamoto,Tokyo
+2024-02-19,Standing Desk,Furniture,5,77213,Watanabe,Fukuoka
+2024-06-16,Office Chair,Furniture,6,49164,Suzuki,Osaka
+2024-09-12,Whiteboard,Furniture,15,16487,Tanaka,Fukuoka
+2024-04-20,Monitor 27inch,Electronics,8,54529,Sato,Fukuoka
+2024-05-26,Keyboard Mechanical,Electronics,16,12917,Yamamoto,Osaka
+2024-07-06,Standing Desk,Furniture,13,81549,Watanabe,Osaka
+2024-07-16,Notebook A4,Stationery,3,505,Sato,Sapporo
+2024-07-20,Keyboard Mechanical,Electronics,4,11085,Watanabe,Nagoya
+2024-07-24,USB-C Hub,Electronics,17,7518,Suzuki,Nagoya
+2024-11-06,Whiteboard,Furniture,5,15057,Watanabe,Nagoya
+2024-06-02,USB-C Hub,Electronics,20,7828,Watanabe,Sapporo
+2024-08-31,Whiteboard,Furniture,10,15626,Tanaka,Fukuoka
+2024-11-01,Keyboard Mechanical,Electronics,1,11538,Watanabe,Sapporo
+2024-09-02,Office Chair,Furniture,19,46992,Watanabe,Fukuoka
+2024-01-17,USB-C Hub,Electronics,8,8514,Suzuki,Tokyo
+2024-07-30,Whiteboard,Furniture,5,14441,Watanabe,Fukuoka
+2024-04-16,Laptop Pro,Electronics,17,124938,Yamamoto,Sapporo
+2024-08-23,Ballpoint Pen Set,Stationery,6,770,Sato,Nagoya
+2024-05-22,Keyboard Mechanical,Electronics,8,11962,Sato,Nagoya
+2024-06-11,Office Chair,Furniture,16,46712,Sato,Nagoya
+2024-07-13,Wireless Mouse,Electronics,18,3551,Sato,Osaka
+2024-06-26,Standing Desk,Furniture,3,70856,Yamamoto,Osaka
+2024-10-14,Office Chair,Furniture,9,47951,Watanabe,Sapporo
+2024-04-25,Office Chair,Furniture,17,42682,Yamamoto,Nagoya
+2024-01-03,Whiteboard,Furniture,5,13801,Suzuki,Fukuoka
+2024-05-27,Whiteboard,Furniture,7,14932,Tanaka,Sapporo
+2024-03-30,Office Chair,Furniture,2,45316,Tanaka,Fukuoka
+2024-01-20,Whiteboard,Furniture,,14058,Tanaka,Nagoya
+2024-09-25,Standing Desk,Furniture,18,77287,Watanabe,Fukuoka
+2024-06-18,Standing Desk,Furniture,4,73207,Sato,Osaka
+2024-10-17,Laptop Pro,Electronics,10,125678,Watanabe,Fukuoka
+2024-07-24,Ballpoint Pen Set,Stationery,3,802,Suzuki,Fukuoka
+2024-05-13,Notebook A4,Stationery,1,543,Sato,Nagoya
+2024-01-06,Standing Desk,Furniture,19,79286,Suzuki,Tokyo
+2024-07-26,Wireless Mouse,Electronics,6,3475,Sato,Tokyo
+2024-04-22,Standing Desk,Furniture,8,75933,Yamamoto,Sapporo
+2024-08-29,Notebook A4,Stationery,18,491,Suzuki,Osaka
+2024-09-26,Keyboard Mechanical,Electronics,3,12895,Tanaka,Sapporo
+2024-09-15,Wireless Mouse,Electronics,18,3193,Suzuki,Nagoya
+2024-10-25,Monitor 27inch,Electronics,7,54360,Yamamoto,Tokyo
+2024-08-21,Whiteboard,Furniture,14,13895,Sato,Tokyo
+2024-04-21,Ballpoint Pen Set,Stationery,1,760,Sato,Tokyo
+2024-08-29,Monitor 27inch,Electronics,3,60435,Suzuki,Fukuoka
+2024-08-17,Notebook A4,Stationery,13,549,Yamamoto,Tokyo
+2024-03-01,Monitor 27inch,Electronics,12,50962,Watanabe,Osaka
+2024-06-01,Office Chair,Furniture,1,48013,Yamamoto,Sapporo
+2024-08-23,Ballpoint Pen Set,Stationery,8,851,Tanaka,Tokyo
+2024-05-03,Ballpoint Pen Set,Stationery,1,818,Tanaka,Fukuoka
+2024-05-05,Keyboard Mechanical,Electronics,2,12412,Suzuki,Sapporo
+2024-03-12,Office Chair,Furniture,2,47289,Watanabe,Nagoya
+2024-05-01,Keyboard Mechanical,Electronics,11,12235,Watanabe,Osaka
+2024-10-12,Ballpoint Pen Set,Stationery,2,768,Suzuki,Fukuoka
+2024-11-25,Monitor 27inch,Electronics,12,54951,Sato,Fukuoka
+2024-04-04,Ballpoint Pen Set,Stationery,13,743,Suzuki,Nagoya
+2024-10-14,USB-C Hub,Electronics,2,8489,Watanabe,Osaka
+2024-06-18,Ballpoint Pen Set,Stationery,7,758,Sato,Tokyo
+2024-01-27,Monitor 27inch,Electronics,7,57470,Watanabe,Tokyo
+2024-12-09,Wireless Mouse,Electronics,19,3281,Sato,Nagoya
+2024-03-01,Laptop Pro,Electronics,7,113083,Suzuki,Sapporo
+2024-10-09,Office Chair,Furniture,8,44069,Yamamoto,Sapporo
+2024-09-19,Notebook A4,Stationery,12,480,Yamamoto,Nagoya
+2024-01-24,Office Chair,Furniture,14,43836,Suzuki,Tokyo
+2024-10-23,Standing Desk,Furniture,19,78831,Suzuki,Nagoya
+2024-09-12,Office Chair,Furniture,8,43918,Sato,Nagoya
+2024-08-23,Whiteboard,Furniture,16,16399,Suzuki,Osaka
+2024-11-24,Monitor 27inch,Electronics,18,54871,Tanaka,Tokyo
+2024-11-24,Monitor 27inch,Electronics,18,54871,Tanaka,Tokyo
+2024-02-04,Laptop Pro,Electronics,8,117897,Watanabe,Fukuoka
+2024-02-04,Laptop Pro,Electronics,8,117897,Watanabe,Fukuoka
+2024-09-04,Notebook A4,Stationery,20,456,Watanabe,Sapporo
+2024-05-20,Ballpoint Pen Set,Stationery,17,721,Watanabe,Fukuoka
+2024-09-25,USB-C Hub,Electronics,4,7371,Watanabe,Nagoya
+2024-02-10,Notebook A4,Stationery,13,476,Watanabe,Osaka
+2024-11-30,Office Chair,Furniture,3,43199,Tanaka,Tokyo
+2024-11-30,Office Chair,Furniture,3,43199,Tanaka,Tokyo
+2024-08-31,Ballpoint Pen Set,Stationery,18,780,Suzuki,Tokyo
+2024-10-16,Whiteboard,Furniture,11,16035,Watanabe,Tokyo
+2024-08-31,Office Chair,Furniture,19,42402,Sato,Sapporo
+2024-06-10,Keyboard Mechanical,Electronics,,12379,Suzuki,Fukuoka
+2024-05-03,Wireless Mouse,Electronics,19,3359,Watanabe,Nagoya
+2024-12-18,Ballpoint Pen Set,Stationery,5,840,Sato,Tokyo
+2024-06-23,Wireless Mouse,Electronics,3,3455,Watanabe,Fukuoka
+2024-08-18,Notebook A4,Stationery,9,452,Yamamoto,Fukuoka
+2024-02-13,USB-C Hub,Electronics,13,8287,Suzuki,Tokyo
+2024-12-30,Wireless Mouse,Electronics,13,3337,Yamamoto,Nagoya
+2024-06-06,Notebook A4,Stationery,1,460,Tanaka,Osaka
+2024-10-12,Wireless Mouse,Electronics,15,3281,Tanaka,Tokyo
+2024-11-02,Notebook A4,Stationery,20,505,Tanaka,Nagoya
+2024-10-13,Ballpoint Pen Set,Stationery,3,782,Watanabe,Sapporo
+2024-03-12,USB-C Hub,Electronics,6,8296,Suzuki,Tokyo
+2024-06-02,USB-C Hub,Electronics,14,7895,Sato,Osaka
+2024-08-22,Whiteboard,Furniture,7,15281,Yamamoto,Nagoya
+2024-08-13,Keyboard Mechanical,Electronics,11,11711,Watanabe,Osaka
+2024-09-02,Standing Desk,Furniture,7,75202,Sato,Nagoya
+2024-06-15,Whiteboard,Furniture,8,16403,Yamamoto,Nagoya
+2024-10-30,Wireless Mouse,Electronics,7,3802,Watanabe,Tokyo
+2024-08-12,Whiteboard,Furniture,7,16328,Tanaka,Fukuoka
+2024-05-03,Whiteboard,Furniture,10,13917,Yamamoto,Fukuoka
+2024-09-02,Wireless Mouse,Electronics,20,3464,Yamamoto,Sapporo
+2024-12-25,Laptop Pro,Electronics,12,126977,Tanaka,Tokyo
+2024-03-26,Office Chair,Furniture,12,46418,Yamamoto,Nagoya
+2024-05-12,Ballpoint Pen Set,Stationery,4,736,Watanabe,Sapporo
+2024-07-19,Keyboard Mechanical,Electronics,12,11330,Watanabe,Osaka
+2024-02-23,Notebook A4,Stationery,16,549,Tanaka,Tokyo
+2024-08-21,USB-C Hub,Electronics,11,7757,Sato,Fukuoka
+2024-06-12,Wireless Mouse,Electronics,15,3456,Tanaka,Tokyo
+2024-05-04,Notebook A4,Stationery,6,514,Sato,Sapporo
+2024-07-26,Ballpoint Pen Set,Stationery,8,873,Yamamoto,Fukuoka
+2024-08-18,Laptop Pro,Electronics,7,125697,Suzuki,Osaka
+2024-10-22,Standing Desk,Furniture,3,81936,Suzuki,Nagoya
+2024-05-14,Notebook A4,Stationery,4,469,Sato,Sapporo
+2024-02-28,Ballpoint Pen Set,Stationery,19,817,Watanabe,Osaka
+2024-02-13,Standing Desk,Furniture,19,84531,Suzuki,Nagoya
+2024-09-18,Wireless Mouse,Electronics,5,3278,Watanabe,Fukuoka
+2024-12-21,Ballpoint Pen Set,Stationery,18,749,Suzuki,Sapporo
+2024-04-05,USB-C Hub,Electronics,5,7983,Tanaka,Nagoya
+2024-07-15,Laptop Pro,Electronics,7,119630,Yamamoto,Fukuoka
+2024-09-07,Whiteboard,Furniture,15,14746,Suzuki,Nagoya
+2024-05-27,Laptop Pro,Electronics,18,114596,Yamamoto,Sapporo
+2024-05-17,Monitor 27inch,Electronics,4,50745,Sato,Sapporo
+2024-10-06,Laptop Pro,Electronics,15,126240,Suzuki,Nagoya
+2024-02-14,Laptop Pro,Electronics,12,118793,Suzuki,Osaka
+2024-11-19,Keyboard Mechanical,Electronics,20,12453,Suzuki,Osaka
+2024-05-23,Laptop Pro,Electronics,18,121681,Sato,Nagoya
+2024-12-13,Keyboard Mechanical,Electronics,17,11441,Yamamoto,Tokyo
+2024-12-25,Standing Desk,Furniture,5,83725,Sato,Osaka
+2024-11-19,Ballpoint Pen Set,Stationery,19,798,Yamamoto,Tokyo
+2024-12-21,Wireless Mouse,Electronics,9,3431,Yamamoto,Nagoya
+2024-08-22,Keyboard Mechanical,Electronics,3,10805,Tanaka,Sapporo
+2024-04-18,Ballpoint Pen Set,Stationery,14,754,Sato,Nagoya
+2024-09-05,Monitor 27inch,Electronics,19,55857,Tanaka,Tokyo
+2024-01-09,Wireless Mouse,Electronics,15,3588,Yamamoto,Fukuoka
+2024-04-13,Laptop Pro,Electronics,14,131804,Sato,Osaka
+2024-05-08,Standing Desk,Furniture,12,71656,Suzuki,Tokyo
+2024-08-07,Ballpoint Pen Set,Stationery,8,820,Tanaka,Osaka
+2024-04-25,Whiteboard,Furniture,19,13733,Tanaka,Nagoya
+2024-12-21,Wireless Mouse,Electronics,14,3841,Yamamoto,Tokyo
+2024-06-02,Wireless Mouse,Electronics,12,3222,Suzuki,Osaka
+2024-11-08,Wireless Mouse,Electronics,1,3521,Suzuki,Osaka
+2024-04-21,Ballpoint Pen Set,Stationery,15,818,Tanaka,Sapporo
+2024-06-10,Ballpoint Pen Set,Stationery,14,776,Tanaka,Osaka
+2024-05-25,Monitor 27inch,Electronics,20,56110,Sato,Osaka
+2024-07-19,Monitor 27inch,Electronics,7,56176,Suzuki,Fukuoka
+2024-11-22,Ballpoint Pen Set,Stationery,16,738,Tanaka,Nagoya
+2024-08-03,Notebook A4,Stationery,19,463,Yamamoto,Tokyo
+2024-05-14,Laptop Pro,Electronics,1,122096,Yamamoto,Sapporo
+2024-07-31,Standing Desk,Furniture,17,80005,Watanabe,Sapporo
+2024-06-07,Keyboard Mechanical,Electronics,3,11166,Suzuki,Sapporo
+2024-06-07,Notebook A4,Stationery,3,489,Suzuki,Tokyo
+2024-02-29,Office Chair,Furniture,14,41275,Sato,Osaka
+2024-12-25,Wireless Mouse,Electronics,,3158,Sato,Sapporo
+2024-03-26,Monitor 27inch,Electronics,9,58112,Sato,Tokyo
+2024-05-19,Laptop Pro,Electronics,14,116040,Watanabe,Tokyo
+2024-01-29,Whiteboard,Furniture,12,14865,Sato,Osaka
+2024-12-11,Standing Desk,Furniture,19,82263,Watanabe,Tokyo
+2024-05-05,Laptop Pro,Electronics,1,128608,Suzuki,Osaka
+2024-04-24,Laptop Pro,Electronics,14,121268,Sato,Nagoya
+2024-09-14,Wireless Mouse,Electronics,4,3550,Suzuki,Sapporo
+2024-08-26,Laptop Pro,Electronics,3,130897,Sato,Nagoya
+2024-07-07,Wireless Mouse,Electronics,1,3537,Sato,Sapporo
+2024-09-09,Office Chair,Furniture,19,44675,Watanabe,Osaka
+2024-01-13,USB-C Hub,Electronics,14,7210,Tanaka,Nagoya
+2024-06-06,Laptop Pro,Electronics,13,126214,Suzuki,Fukuoka
+2024-12-30,Whiteboard,Furniture,5,16383,Suzuki,Sapporo
+2024-08-22,Ballpoint Pen Set,Stationery,12,832,Tanaka,Sapporo
+2024-02-08,USB-C Hub,Electronics,13,8219,Suzuki,Osaka
+2024-07-20,Standing Desk,Furniture,11,74271,Sato,Fukuoka
+2024-03-10,Standing Desk,Furniture,7,73844,Suzuki,Tokyo
+2024-07-27,USB-C Hub,Electronics,11,7919,Suzuki,Fukuoka
+2024-02-16,Standing Desk,Furniture,4,77428,Watanabe,Tokyo
+2024-03-16,Office Chair,Furniture,11,48023,Sato,Fukuoka
+2024-05-13,Monitor 27inch,Electronics,10,50038,Yamamoto,Fukuoka
+2024-02-18,Monitor 27inch,Electronics,8,57728,Suzuki,Tokyo
+2024-03-07,Laptop Pro,Electronics,8,109480,Tanaka,Sapporo
+2024-01-12,Keyboard Mechanical,Electronics,3,11421,Yamamoto,Osaka
+2024-03-03,Wireless Mouse,Electronics,11,3783,Suzuki,Sapporo
+2024-09-11,Ballpoint Pen Set,Stationery,,851,Suzuki,Nagoya
+2024-05-23,Office Chair,Furniture,9,48674,Watanabe,Sapporo
+2024-09-12,Keyboard Mechanical,Electronics,10,11389,Tanaka,Tokyo
+2024-04-12,Standing Desk,Furniture,14,76175,Suzuki,Sapporo
+2024-09-02,Laptop Pro,Electronics,12,131745,Watanabe,Sapporo
+2024-01-14,Notebook A4,Stationery,6,488,Sato,Tokyo
+2024-04-29,Whiteboard,Furniture,19,15088,Suzuki,Nagoya
+2024-04-22,Monitor 27inch,Electronics,2,58479,Yamamoto,Nagoya
+2024-06-11,USB-C Hub,Electronics,19,7481,Watanabe,Tokyo
+2024-03-13,Notebook A4,Stationery,19,544,Yamamoto,Sapporo
+2024-02-16,Standing Desk,Furniture,2,72938,Tanaka,Sapporo
+2024-04-13,Whiteboard,Furniture,20,13502,Suzuki,Nagoya
+2024-12-26,Laptop Pro,Electronics,19,108525,Watanabe,Nagoya
+2024-10-27,Wireless Mouse,Electronics,13,3411,Suzuki,Osaka
+2024-11-28,Ballpoint Pen Set,Stationery,16,846,Watanabe,Sapporo
+2024-03-30,Notebook A4,Stationery,19,472,Sato,Osaka
+2024-07-19,USB-C Hub,Electronics,19,8366,Watanabe,Tokyo
+2024-04-23,USB-C Hub,Electronics,20,8163,Yamamoto,Osaka
+2024-06-26,Notebook A4,Stationery,8,524,Tanaka,Nagoya
+2024-05-07,Whiteboard,Furniture,7,13534,Tanaka,Tokyo
+2024-03-26,Laptop Pro,Electronics,14,117262,Yamamoto,Nagoya
+2024-10-22,Monitor 27inch,Electronics,16,53628,Suzuki,Fukuoka
+2024-05-30,Wireless Mouse,Electronics,,3709,Tanaka,Tokyo
+2024-03-23,Notebook A4,Stationery,13,467,Tanaka,Nagoya
+2024-12-26,Keyboard Mechanical,Electronics,16,13164,Suzuki,Sapporo
+2024-06-18,Ballpoint Pen Set,Stationery,4,745,Watanabe,Sapporo
+2024-05-01,Standing Desk,Furniture,10,80505,Watanabe,Fukuoka
+2024-08-06,USB-C Hub,Electronics,1,7287,Watanabe,Fukuoka
+2024-03-28,Office Chair,Furniture,7,41372,Yamamoto,Tokyo
+2024-09-07,Standing Desk,Furniture,16,82444,Watanabe,Fukuoka
+2024-07-08,USB-C Hub,Electronics,13,7793,Yamamoto,Fukuoka
+2024-10-15,Standing Desk,Furniture,9,73729,Tanaka,Tokyo
+2024-10-28,Notebook A4,Stationery,14,530,Yamamoto,Sapporo
+2024-10-20,Ballpoint Pen Set,Stationery,16,874,Tanaka,Fukuoka
+2024-10-19,Laptop Pro,Electronics,17,120050,Tanaka,Fukuoka
+2024-04-18,USB-C Hub,Electronics,6,8718,Yamamoto,Tokyo
+2024-10-31,Ballpoint Pen Set,Stationery,5,752,Tanaka,Tokyo
+2024-06-15,Ballpoint Pen Set,Stationery,18,809,Tanaka,Sapporo
+2024-02-27,Keyboard Mechanical,Electronics,14,12054,Watanabe,Sapporo
+2024-02-21,Wireless Mouse,Electronics,19,3797,Sato,Fukuoka
+2024-10-19,Standing Desk,Furniture,16,76175,Sato,Fukuoka
+2024-01-20,USB-C Hub,Electronics,13,8189,Suzuki,Tokyo
+2024-01-11,Whiteboard,Furniture,12,16262,Sato,Nagoya
+2024-04-26,Whiteboard,Furniture,4,16074,Yamamoto,Nagoya
+2024-11-26,Standing Desk,Furniture,20,81569,Yamamoto,Fukuoka
+2024-09-20,Monitor 27inch,Electronics,2,59039,Watanabe,Fukuoka
+2024-10-18,USB-C Hub,Electronics,,8448,Suzuki,Tokyo
+2024-07-03,Office Chair,Furniture,2,40797,Yamamoto,Sapporo
+2024-12-14,Ballpoint Pen Set,Stationery,4,821,Watanabe,Fukuoka
+2024-10-27,USB-C Hub,Electronics,16,8736,Sato,Tokyo
+2024-03-24,Standing Desk,Furniture,2,70628,Suzuki,Osaka
+2024-11-29,Office Chair,Furniture,9,46599,Tanaka,Fukuoka
+2024-01-05,USB-C Hub,Electronics,20,8235,Sato,Nagoya
+2024-08-23,Ballpoint Pen Set,Stationery,12,863,Watanabe,Sapporo
+2024-09-18,Ballpoint Pen Set,Stationery,1,813,Sato,Sapporo
+2024-12-16,Keyboard Mechanical,Electronics,10,12261,Sato,Nagoya
+2024-04-06,Standing Desk,Furniture,10,74273,Tanaka,Sapporo
+2024-01-14,Ballpoint Pen Set,Stationery,5,825,Sato,Fukuoka
+2024-10-25,Ballpoint Pen Set,Stationery,2,782,Suzuki,Nagoya
+2024-12-09,Office Chair,Furniture,16,46676,Suzuki,Sapporo
+2024-03-06,USB-C Hub,Electronics,16,7670,Watanabe,Osaka
+2024-06-30,Notebook A4,Stationery,8,515,Yamamoto,Nagoya
+2024-08-25,Notebook A4,Stationery,10,476,Watanabe,Sapporo
+2024-09-13,Keyboard Mechanical,Electronics,7,10970,Watanabe,Nagoya
+2024-03-11,Ballpoint Pen Set,Stationery,5,728,Watanabe,Fukuoka
+2024-02-11,USB-C Hub,Electronics,6,7706,Suzuki,Nagoya
+2024-04-17,Laptop Pro,Electronics,9,108113,Suzuki,Fukuoka
+2024-11-20,Wireless Mouse,Electronics,14,3240,Yamamoto,Fukuoka
+2024-07-10,Laptop Pro,Electronics,7,108905,Watanabe,Osaka
+2024-04-25,Laptop Pro,Electronics,8,124241,Suzuki,Tokyo
+2024-03-26,Ballpoint Pen Set,Stationery,10,800,Sato,Fukuoka
+2024-08-10,Monitor 27inch,Electronics,11,56060,Sato,Fukuoka
+2024-07-25,Notebook A4,Stationery,,525,Suzuki,Osaka
+2024-03-04,Laptop Pro,Electronics,6,122152,Tanaka,Fukuoka
+2024-01-25,Standing Desk,Furniture,20,82231,Tanaka,Tokyo
+2024-08-15,Laptop Pro,Electronics,14,124553,Yamamoto,Osaka
+2024-06-03,Office Chair,Furniture,1,46756,Watanabe,Nagoya
+2024-08-02,Keyboard Mechanical,Electronics,5,12253,Watanabe,Tokyo
+2024-09-11,Standing Desk,Furniture,4,71978,Sato,Sapporo
+2024-05-31,Office Chair,Furniture,14,43721,Suzuki,Fukuoka
+2024-12-09,Notebook A4,Stationery,1,473,Watanabe,Fukuoka
+2024-02-08,USB-C Hub,Electronics,17,8719,Sato,Osaka
+2024-05-15,Whiteboard,Furniture,10,16465,Suzuki,Tokyo
+2024-08-06,Standing Desk,Furniture,11,75819,Tanaka,Tokyo
+2024-06-17,USB-C Hub,Electronics,6,8261,Watanabe,Nagoya
+2024-04-03,Wireless Mouse,Electronics,11,3410,Yamamoto,Nagoya
+2024-08-03,Ballpoint Pen Set,Stationery,16,830,Tanaka,Osaka
+2024-02-23,Laptop Pro,Electronics,6,131557,Watanabe,Fukuoka
+2024-11-09,USB-C Hub,Electronics,,8178,Suzuki,Fukuoka
